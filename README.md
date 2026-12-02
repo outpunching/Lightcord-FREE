@@ -2,7 +2,7 @@
 
 Lightcord Free is a lightweight custom Discord client focused on stereo voice, audio control, and a clean experience.
 
-![Lightcord stereo Discord client]([https://lightcord.shop/og.png](https://media.discordapp.net/attachments/939421268841750578/1577611558106693672/1788260173413-01a05c9c-0ecb-7d59-88c5-1cee2b815b47.png?ex=6b1130c2&is=6b0fdf42&hm=1c0671e3c19b16dbe51e7b2261d7a01fe942d00fe083578d76e0b24888d7127a&format=webp&quality=lossless&width=768&height=768))
+![Lightcord stereo Discord client]([https://lightcord.shop/og.png](https://media.discordapp.net/attachments/939421268841750578/1577611558106693672/1788260173413-01a05c9c-0ecb-7d59-88c5-1cee2b815b47.png?ex=6b1130c2&is=6b0fdf42&hm=1c0671e3c19b16dbe51e7b2261d7a01fe942d00fe083578d76e0b24888d7127a&format=webp&quality=lossless&width=768&height=768)
 
 ## Official links
 
